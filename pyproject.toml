@@ -9,6 +9,7 @@ description = "Reconcile home energy data and publish reports to Hubitat."
 readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
+license-files = ["LICENSE"]
 dependencies = [
     "pandas>=2.2,<4",
     "numpy>=1.26,<3",
